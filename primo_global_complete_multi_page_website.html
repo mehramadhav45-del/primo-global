@@ -1,0 +1,1356 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PRIMO Global — Premier B2B Export House | India to Global Markets</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'primo-navy': '#0B132B',
+            'primo-navy-light': '#162244',
+            'primo-gold': '#C5A059',
+            'primo-gold-light': '#DFC080',
+            'primo-offwhite': '#F8F9FA'
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            serif: ['"Playfair Display"', 'serif']
+          },
+          boxShadow: {
+            luxury: '0 20px 45px -15px rgba(11, 19, 43, 0.14)'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    .nav-pill.active {
+      background-color: #C5A059;
+      color: #0B132B;
+      font-weight: 700;
+    }
+    .img-fallback-bg {
+      background: linear-gradient(135deg, #0B132B 0%, #1C2951 55%, #2B3B6B 100%);
+    }
+  </style>
+</head>
+<body class="bg-primo-offwhite text-slate-800 font-sans antialiased selection:bg-primo-gold selection:text-primo-navy">
+
+  <!-- TOP CORPORATE UTILITY BAR -->
+  <div class="bg-primo-navy text-slate-300 text-xs border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-4 sm:gap-6">
+        <span class="inline-flex items-center gap-2 text-primo-gold font-semibold tracking-wider uppercase">
+          <i class="fa-solid fa-globe"></i> Certified Indian Export House
+        </span>
+        <span class="hidden md:inline-flex items-center gap-2">
+          <i class="fa-solid fa-location-dot text-primo-gold"></i> Jaipur, Rajasthan, India
+        </span>
+      </div>
+      <div class="flex items-center gap-4 sm:gap-6">
+        <a href="mailto:exports@primoglobal.co.in" class="hover:text-primo-gold transition-colors inline-flex items-center gap-1.5">
+          <i class="fa-solid fa-envelope text-primo-gold"></i> exports@primoglobal.co.in
+        </a>
+        <a href="https://wa.me/919829012345?text=Hello%20PRIMO%20Global,%20I%20would%20like%20to%20inquire%20about%20B2B%20export%20orders." target="_blank" rel="noopener" class="text-emerald-400 hover:text-emerald-300 font-semibold inline-flex items-center gap-1.5">
+          <i class="fa-brands fa-whatsapp text-sm"></i> +91 98290 12345
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY HEADER & DIVISION NAVIGATION -->
+  <header class="sticky top-0 z-40 bg-primo-navy/95 backdrop-blur-md border-b border-primo-gold/25 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo -->
+        <button onclick="switchPage('home')" class="flex items-center gap-3.5 text-left group focus:outline-none">
+          <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-primo-gold to-amber-600 flex items-center justify-center text-primo-navy font-serif font-bold text-2xl shadow-md group-hover:scale-105 transition-transform">
+            P
+          </div>
+          <div>
+            <span class="block text-white font-serif font-bold text-xl tracking-wide leading-none">
+              PRIMO <span class="text-primo-gold">GLOBAL</span>
+            </span>
+            <span class="block text-[10px] uppercase tracking-[0.24em] text-slate-400 mt-1">
+              International Trade &amp; Exports
+            </span>
+          </div>
+        </button>
+
+        <!-- Desktop Division Nav -->
+        <nav class="hidden xl:flex items-center gap-1.5 bg-white/5 p-1.5 rounded-2xl border border-white/10" aria-label="Primary Divisions">
+          <button onclick="switchPage('home')" data-nav="home" class="nav-pill active px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-200 hover:text-white transition-all">
+            Home
+          </button>
+          <button onclick="switchPage('food')" data-nav="food" class="nav-pill px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-200 hover:text-white transition-all">
+            Food Products
+          </button>
+          <button onclick="switchPage('electricals')" data-nav="electricals" class="nav-pill px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-200 hover:text-white transition-all">
+            Electricals
+          </button>
+          <button onclick="switchPage('wires')" data-nav="wires" class="nav-pill px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-200 hover:text-white transition-all">
+            Wires &amp; Cables
+          </button>
+          <button onclick="switchPage('sanitary')" data-nav="sanitary" class="nav-pill px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-200 hover:text-white transition-all">
+            Building &amp; Sanitary
+          </button>
+          <button onclick="switchPage('produce')" data-nav="produce" class="nav-pill px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-200 hover:text-white transition-all">
+            Fresh Produce
+          </button>
+        </nav>
+
+        <!-- CTA & Mobile Toggle -->
+        <div class="flex items-center gap-3">
+          <button onclick="openQuoteModal('General B2B Export Inquiry')" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-primo-gold hover:bg-primo-gold-light text-primo-navy font-bold text-xs uppercase tracking-wider shadow-md transition-all">
+            <i class="fa-solid fa-file-invoice"></i> Request Quote
+          </button>
+          <button onclick="toggleMobileMenu()" class="xl:hidden p-2.5 rounded-xl bg-white/10 text-white hover:bg-white/20 transition-colors" aria-label="Toggle navigation menu">
+            <i class="fa-solid fa-bars text-lg"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile / Tablet Division Drawer -->
+      <div id="mobileMenu" class="hidden xl:hidden pb-4 pt-2 border-t border-white/10">
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
+          <button onclick="switchPage('home'); toggleMobileMenu()" data-nav="home" class="nav-pill active px-3.5 py-2.5 rounded-xl text-xs font-semibold text-slate-200 text-left">
+            Home
+          </button>
+          <button onclick="switchPage('food'); toggleMobileMenu()" data-nav="food" class="nav-pill px-3.5 py-2.5 rounded-xl text-xs font-semibold text-slate-200 text-left">
+            Food Products
+          </button>
+          <button onclick="switchPage('electricals'); toggleMobileMenu()" data-nav="electricals" class="nav-pill px-3.5 py-2.5 rounded-xl text-xs font-semibold text-slate-200 text-left">
+            Electricals
+          </button>
+          <button onclick="switchPage('wires'); toggleMobileMenu()" data-nav="wires" class="nav-pill px-3.5 py-2.5 rounded-xl text-xs font-semibold text-slate-200 text-left">
+            Wires &amp; Cables
+          </button>
+          <button onclick="switchPage('sanitary'); toggleMobileMenu()" data-nav="sanitary" class="nav-pill px-3.5 py-2.5 rounded-xl text-xs font-semibold text-slate-200 text-left">
+            Building &amp; Sanitary
+          </button>
+          <button onclick="switchPage('produce'); toggleMobileMenu()" data-nav="produce" class="nav-pill px-3.5 py-2.5 rounded-xl text-xs font-semibold text-slate-200 text-left">
+            Fresh Produce
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- PAGE 1: HOME (CORPORATE LANDING & EXPORT PORTFOLIO)                   -->
+  <!-- ===================================================================== -->
+  <main id="page-home" class="page-view">
+    <!-- Hero Banner -->
+    <section class="relative bg-primo-navy text-white overflow-hidden">
+      <div class="absolute inset-0 opacity-20">
+        <img
+          src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1800&q=80"
+          alt="Global container shipping and international trade logistics"
+          class="w-full h-full object-cover"
+        />
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-r from-primo-navy via-primo-navy/95 to-primo-navy/75"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+        <div class="max-w-3xl">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primo-gold/15 border border-primo-gold/40 text-primo-gold text-xs font-bold uppercase tracking-widest mb-6">
+            <i class="fa-solid fa-award"></i> Trusted Multi-Sector Export Partner
+          </div>
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">
+            Bridging Indian Manufacturing Excellence with <span class="text-primo-gold">Global Markets</span>
+          </h1>
+          <p class="mt-6 text-lg text-slate-300 leading-relaxed">
+            PRIMO Global delivers end-to-end B2B procurement, private-label packaging, rigorous quality assurance, and containerized worldwide shipping across Food Products, Electrical Engineering, Wires &amp; Cables, Building &amp; Sanitaryware, and Fresh Agricultural Produce.
+          </p>
+          <div class="mt-9 flex flex-wrap items-center gap-4">
+            <button onclick="switchPage('food')" class="px-7 py-4 rounded-2xl bg-primo-gold hover:bg-primo-gold-light text-primo-navy font-bold text-sm uppercase tracking-wider shadow-xl transition-all inline-flex items-center gap-2.5">
+              Explore Export Divisions <i class="fa-solid fa-arrow-right"></i>
+            </button>
+            <button onclick="openQuoteModal('Bulk Container Export Inquiry')" class="px-7 py-4 rounded-2xl bg-white/10 hover:bg-white/15 text-white border border-white/25 font-semibold text-sm uppercase tracking-wider transition-all inline-flex items-center gap-2.5">
+              <i class="fa-solid fa-ship text-primo-gold"></i> Request FOB / CIF Quote
+            </button>
+          </div>
+        </div>
+
+        <!-- Key Export Metrics -->
+        <div class="mt-16 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+          <div class="p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
+            <div class="text-3xl font-serif font-bold text-primo-gold">35+</div>
+            <div class="text-xs uppercase tracking-wider text-slate-300 mt-1">Destination Countries</div>
+          </div>
+          <div class="p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
+            <div class="text-3xl font-serif font-bold text-primo-gold">100%</div>
+            <div class="text-xs uppercase tracking-wider text-slate-300 mt-1">Pre-Shipment Inspection</div>
+          </div>
+          <div class="p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
+            <div class="text-3xl font-serif font-bold text-primo-gold">6</div>
+            <div class="text-xs uppercase tracking-wider text-slate-300 mt-1">Core Export Verticals</div>
+          </div>
+          <div class="p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
+            <div class="text-3xl font-serif font-bold text-primo-gold">IEC / ISO</div>
+            <div class="text-xs uppercase tracking-wider text-slate-300 mt-1">International Compliance</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Export Portfolio Grid -->
+    <section class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-primo-gold font-bold text-xs uppercase tracking-[0.25em]">Global Trade Divisions</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-primo-navy mt-2">Our Core Export Portfolio</h2>
+        <p class="text-slate-600 mt-3 text-base">
+          Select any vertical below to inspect detailed product lines, international specifications, export packaging options, and direct B2B quotation channels.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Portfolio 1: Food Products -->
+        <div class="bg-white rounded-3xl overflow-hidden shadow-luxury border border-slate-200/80 flex flex-col justify-between group hover:border-primo-gold transition-all">
+          <div>
+            <div class="relative h-56 img-fallback-bg overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=900&q=85"
+                alt="Food Products — Spices, Pasta, Basmati Rice, Confectionery & Tomato Puree"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-primo-navy/90 text-primo-gold text-xs font-bold uppercase tracking-wider">
+                Division 01
+              </span>
+            </div>
+            <div class="p-7">
+              <h3 class="font-serif text-2xl font-bold text-primo-navy">FOOD PRODUCTS</h3>
+              <p class="text-slate-600 text-sm mt-2.5 leading-relaxed">
+                Premium Indian Basmati &amp; Non-Basmati Rice, Durum Wheat Pasta, Whole &amp; Ground Spices, Confectionery, and Concentrated Tomato Purée.
+              </p>
+            </div>
+          </div>
+          <div class="px-7 pb-7 pt-2 flex items-center justify-between gap-3">
+            <button onclick="switchPage('food')" class="flex-1 py-3 px-4 rounded-xl bg-primo-navy hover:bg-primo-navy-light text-white font-bold text-xs uppercase tracking-wider transition-all inline-flex items-center justify-center gap-2">
+              View All <i class="fa-solid fa-arrow-right text-primo-gold"></i>
+            </button>
+            <button onclick="openQuoteModal('Food Products Division')" class="py-3 px-4 rounded-xl border border-slate-300 hover:border-primo-gold text-primo-navy font-semibold text-xs uppercase tracking-wider transition-all">
+              Quote
+            </button>
+          </div>
+        </div>
+
+        <!-- Portfolio 2: Electricals -->
+        <div class="bg-white rounded-3xl overflow-hidden shadow-luxury border border-slate-200/80 flex flex-col justify-between group hover:border-primo-gold transition-all">
+          <div>
+            <div class="relative h-56 img-fallback-bg overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1565814329452-e1efa11c5b89?auto=format&fit=crop&w=900&q=85"
+                alt="Electricals — Ceiling Fans, Storage Geysers & Commercial LED Lighting"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-primo-navy/90 text-primo-gold text-xs font-bold uppercase tracking-wider">
+                Division 02
+              </span>
+            </div>
+            <div class="p-7">
+              <h3 class="font-serif text-2xl font-bold text-primo-navy">ELECTRICALS</h3>
+              <p class="text-slate-600 text-sm mt-2.5 leading-relaxed">
+                High-air-delivery 100% copper-motor Ceiling &amp; Industrial Fans, Glass-lined 10L–50L Storage Geysers, and Commercial LED Lighting systems.
+              </p>
+            </div>
+          </div>
+          <div class="px-7 pb-7 pt-2 flex items-center justify-between gap-3">
+            <button onclick="switchPage('electricals')" class="flex-1 py-3 px-4 rounded-xl bg-primo-navy hover:bg-primo-navy-light text-white font-bold text-xs uppercase tracking-wider transition-all inline-flex items-center justify-center gap-2">
+              View All <i class="fa-solid fa-arrow-right text-primo-gold"></i>
+            </button>
+            <button onclick="openQuoteModal('Electricals Division')" class="py-3 px-4 rounded-xl border border-slate-300 hover:border-primo-gold text-primo-navy font-semibold text-xs uppercase tracking-wider transition-all">
+              Quote
+            </button>
+          </div>
+        </div>
+
+        <!-- Portfolio 3: Wires & Cables -->
+        <div class="bg-white rounded-3xl overflow-hidden shadow-luxury border border-slate-200/80 flex flex-col justify-between group hover:border-primo-gold transition-all">
+          <div>
+            <div class="relative h-56 img-fallback-bg overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?auto=format&fit=crop&w=900&q=85"
+                alt="Wires & Cables — Multi-Core Copper & Industrial Power Cables"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-primo-navy/90 text-primo-gold text-xs font-bold uppercase tracking-wider">
+                Division 03
+              </span>
+            </div>
+            <div class="p-7">
+              <h3 class="font-serif text-2xl font-bold text-primo-navy">WIRES &amp; CABLES</h3>
+              <p class="text-slate-600 text-sm mt-2.5 leading-relaxed">
+                FR/FRLS House Wires, Multi-Core Flexible Copper Cables, and XLPE Armored Power Cables engineered to IEC &amp; BS international standards.
+              </p>
+            </div>
+          </div>
+          <div class="px-7 pb-7 pt-2 flex items-center justify-between gap-3">
+            <button onclick="switchPage('wires')" class="flex-1 py-3 px-4 rounded-xl bg-primo-navy hover:bg-primo-navy-light text-white font-bold text-xs uppercase tracking-wider transition-all inline-flex items-center justify-center gap-2">
+              View All <i class="fa-solid fa-arrow-right text-primo-gold"></i>
+            </button>
+            <button onclick="openQuoteModal('Wires & Cables Division')" class="py-3 px-4 rounded-xl border border-slate-300 hover:border-primo-gold text-primo-navy font-semibold text-xs uppercase tracking-wider transition-all">
+              Quote
+            </button>
+          </div>
+        </div>
+
+        <!-- Portfolio 4: Building & Sanitary -->
+        <div class="bg-white rounded-3xl overflow-hidden shadow-luxury border border-slate-200/80 flex flex-col justify-between group hover:border-primo-gold transition-all">
+          <div>
+            <div class="relative h-56 img-fallback-bg overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=900&q=85"
+                alt="Building & Sanitary — Vitrified Tiles, Wash Basins, Commodes & Pipes"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-primo-navy/90 text-primo-gold text-xs font-bold uppercase tracking-wider">
+                Division 04
+              </span>
+            </div>
+            <div class="p-7">
+              <h3 class="font-serif text-2xl font-bold text-primo-navy">BUILDING &amp; SANITARY</h3>
+              <p class="text-slate-600 text-sm mt-2.5 leading-relaxed">
+                GVT/PGVT Vitrified &amp; Ceramic Tiles, Modern Ceramic Wash Basins &amp; Commodes, and High-Pressure UPVC/CPVC/HDPE Piping Systems.
+              </p>
+            </div>
+          </div>
+          <div class="px-7 pb-7 pt-2 flex items-center justify-between gap-3">
+            <button onclick="switchPage('sanitary')" class="flex-1 py-3 px-4 rounded-xl bg-primo-navy hover:bg-primo-navy-light text-white font-bold text-xs uppercase tracking-wider transition-all inline-flex items-center justify-center gap-2">
+              View All <i class="fa-solid fa-arrow-right text-primo-gold"></i>
+            </button>
+            <button onclick="openQuoteModal('Building & Sanitary Division')" class="py-3 px-4 rounded-xl border border-slate-300 hover:border-primo-gold text-primo-navy font-semibold text-xs uppercase tracking-wider transition-all">
+              Quote
+            </button>
+          </div>
+        </div>
+
+        <!-- Portfolio 5: Fresh Produce -->
+        <div class="bg-white rounded-3xl overflow-hidden shadow-luxury border border-slate-200/80 flex flex-col justify-between group hover:border-primo-gold transition-all">
+          <div>
+            <div class="relative h-56 img-fallback-bg overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=900&q=85"
+                alt="Fresh Produce — Export Grade Onions, Potatoes, Pomegranates & Bananas"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-primo-navy/90 text-primo-gold text-xs font-bold uppercase tracking-wider">
+                Division 05
+              </span>
+            </div>
+            <div class="p-7">
+              <h3 class="font-serif text-2xl font-bold text-primo-navy">FRESH PRODUCE</h3>
+              <p class="text-slate-600 text-sm mt-2.5 leading-relaxed">
+                APEDA-certified farm-fresh Red Onions, Table Potatoes, Bhagwa Pomegranates, and Cavendish Bananas shipped in temperature-controlled reefers.
+              </p>
+            </div>
+          </div>
+          <div class="px-7 pb-7 pt-2 flex items-center justify-between gap-3">
+            <button onclick="switchPage('produce')" class="flex-1 py-3 px-4 rounded-xl bg-primo-navy hover:bg-primo-navy-light text-white font-bold text-xs uppercase tracking-wider transition-all inline-flex items-center justify-center gap-2">
+              View All <i class="fa-solid fa-arrow-right text-primo-gold"></i>
+            </button>
+            <button onclick="openQuoteModal('Fresh Produce Division')" class="py-3 px-4 rounded-xl border border-slate-300 hover:border-primo-gold text-primo-navy font-semibold text-xs uppercase tracking-wider transition-all">
+              Quote
+            </button>
+          </div>
+        </div>
+
+        <!-- Portfolio 6: Custom Sourcing & Private Label -->
+        <div class="bg-primo-navy text-white rounded-3xl overflow-hidden shadow-luxury border border-primo-gold/40 flex flex-col justify-between p-8">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-primo-gold/20 text-primo-gold text-xs font-bold uppercase tracking-wider mb-5">
+              OEM &amp; Private Label
+            </span>
+            <h3 class="font-serif text-2xl font-bold text-white">CUSTOM BULK SOURCING</h3>
+            <p class="text-slate-300 text-sm mt-3 leading-relaxed">
+              Need consolidated multi-product containers (LCL / 20ft FCL / 40ft HQ) or custom retail branding in English, Arabic, French, or Spanish? Our trade desk handles end-to-end compliance.
+            </p>
+            <ul class="mt-5 space-y-2 text-xs text-slate-200">
+              <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-primo-gold"></i> SGS / Bureau Veritas Third-Party Inspection</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-primo-gold"></i> Phytosanitary, COO, Halal &amp; Health Certificates</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-primo-gold"></i> Flexible LC, CAD &amp; TT Payment Terms</li>
+            </ul>
+          </div>
+          <div class="mt-7">
+            <button onclick="openQuoteModal('Custom Consolidation / Private Label')" class="w-full py-3.5 px-5 rounded-xl bg-primo-gold hover:bg-primo-gold-light text-primo-navy font-bold text-xs uppercase tracking-wider transition-all">
+              Consult Export Desk
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- PAGE 2: FOOD PRODUCTS (WORD-FOR-WORD REPLICA)                         -->
+  <!-- ===================================================================== -->
+  <section id="page-food" class="page-view hidden">
+    <!-- Hero Header -->
+    <div class="bg-primo-navy text-white py-16 sm:py-20 border-b border-primo-gold/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-wrap items-center gap-2 text-xs text-primo-gold font-bold uppercase tracking-widest mb-4">
+          <button onclick="switchPage('home')" class="hover:underline">Home</button>
+          <span>/</span>
+          <span>Food Products Details</span>
+        </div>
+        <h1 class="font-serif text-4xl sm:text-5xl font-bold text-white">FOOD PRODUCTS</h1>
+        <p class="mt-4 text-lg text-slate-300 max-w-3xl leading-relaxed">
+          Delivering farm-to-port excellence across premium Indian grains, authentic spices, durum wheat pasta, confectionery, and processed culinary essentials for global retail and foodservice importers.
+        </p>
+      </div>
+    </div>
+
+    <!-- 4 Operational Pillars: SOURCING, SPECS, PACKAGING, LOGISTICS -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="bg-white p-6 rounded-2xl shadow-luxury border-t-4 border-primo-gold">
+          <div class="w-10 h-10 rounded-xl bg-primo-navy text-primo-gold flex items-center justify-center mb-4">
+            <i class="fa-solid fa-seedling"></i>
+          </div>
+          <h2 class="font-bold text-primo-navy text-sm uppercase tracking-wider">SOURCING</h2>
+          <p class="text-slate-600 text-xs mt-2 leading-relaxed">
+            Direct procurement from FSSAI, APEDA, and BRC-certified mills and processing facilities across India’s premier agricultural belts.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl shadow-luxury border-t-4 border-primo-gold">
+          <div class="w-10 h-10 rounded-xl bg-primo-navy text-primo-gold flex items-center justify-center mb-4">
+            <i class="fa-solid fa-microscope"></i>
+          </div>
+          <h2 class="font-bold text-primo-navy text-sm uppercase tracking-wider">SPECS</h2>
+          <p class="text-slate-600 text-xs mt-2 leading-relaxed">
+            Strict laboratory verification for moisture content, purity, aflatoxin limits, shelf-life stability, and destination country food-safety norms.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl shadow-luxury border-t-4 border-primo-gold">
+          <div class="w-10 h-10 rounded-xl bg-primo-navy text-primo-gold flex items-center justify-center mb-4">
+            <i class="fa-solid fa-box-open"></i>
+          </div>
+          <h2 class="font-bold text-primo-navy text-sm uppercase tracking-wider">PACKAGING</h2>
+          <p class="text-slate-600 text-xs mt-2 leading-relaxed">
+            Custom private-label retail pouches, PET jars, tin cans, corrugated master cartons, and moisture-barrier PP/BOPP bulk sacks (1kg to 50kg).
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl shadow-luxury border-t-4 border-primo-gold">
+          <div class="w-10 h-10 rounded-xl bg-primo-navy text-primo-gold flex items-center justify-center mb-4">
+            <i class="fa-solid fa-ship"></i>
+          </div>
+          <h2 class="font-bold text-primo-navy text-sm uppercase tracking-wider">LOGISTICS</h2>
+          <p class="text-slate-600 text-xs mt-2 leading-relaxed">
+            Fumigated food-grade 20ft &amp; 40ft container loading from Mundra &amp; Nhava Sheva ports with complete Phytosanitary, Health, and Halal documentation.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Food Product Categories -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Food Card 1: Basmati & Non-Basmati Rice -->
+        <article class="bg-white rounded-3xl overflow-hidden shadow-luxury border border-slate-200/90 flex flex-col justify-between">
+          <div>
+            <div class="relative h-64 img-fallback-bg overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=900&q=85"
+                alt="Premium Indian Basmati & Non-Basmati Rice"
+                class="w-full h-full object-cover"
+              />
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-primo-navy/90 text-primo-gold text-xs font-bold uppercase tracking-wider">
+                Flagship Grain Export
+              </span>
+            </div>
+            <div class="p-8">
+              <h3 class="font-serif text-2xl font-bold text-primo-navy">INDIAN BASMATI &amp; NON-BASMATI RICE</h3>
+              <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+                Aged extra-long-grain 1121 Steam, Sella (Parboiled), Golden Sella, Raw Basmati, and IR64 / Swarna Non-Basmati rice processed with Sortex optical cleaning.
+              </p>
+              <ul class="mt-4 space-y-1.5 text-xs text-slate-700">
+                <li><strong>Average Grain Length:</strong> 8.35 mm+ (1121 Grade) | Moisture: &lt; 12.5%</li>
+                <li><strong>Packaging:</strong> 1kg, 5kg, 10kg, 25kg &amp; 50kg Non-Woven / BOPP / Jute Bags</li>
+              </ul>
+            </div>
+          </div>
+          <div class="px-8 pb-8 flex flex-wrap gap-3">
+            <button onclick="openQuoteModal('Indian Basmati & Non-Basmati Rice')" class="flex-1 py-3 px-5 rounded-xl bg-primo-navy hover:bg-primo-navy-light text-white font-bold text-xs uppercase tracking-wider transition-all">
+              Request Export Quote
+            </button>
+            <a href="https://wa.me/919829012345?text=Hello%20PRIMO%20Global,%20please%20share%20FOB/CIF%20rates%20for%20Basmati%20Rice." target="_blank" rel="noopener" class="py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs uppercase tracking-wider inline-flex items-center gap-2">
+              <i class="fa-brands fa-whatsapp"></i> WhatsApp
+            </a>
+          </div>
+        </article>
+
+        <!-- Food Card 2: Spaghetti & Durum Wheat Pasta -->
+        <article class="bg-white rounded-3xl overflow-hidden shadow-luxury border border-slate-200/90 flex flex-col justify-between">
+          <div>
+            <div class="relative h-64 img-fallback-bg overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1551462147-ff29053bfc14?auto=format&fit=crop&w=900&q=85"
+                alt="Spaghetti & Durum Wheat Pasta"
+                class="w-full h-full object-cover"
+              />
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-primo-navy/90 text-primo-gold text-xs font-bold uppercase tracking-wider">
+                100% Durum Semolina
+              </span>
+            </div>
+            <div class="p-8">
+              <h3 class="font-serif text-2xl font-bold text-primo-navy">SPAGHETTI &amp; PASTA</h3>
+              <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+                Non-sticky, firm-texture Spaghetti, Penne Rigate, Fusilli, Elbow Macaroni, and Vermicelli extruded from high-protein golden durum wheat semolina.
+              </p>
+              <ul class="mt-4 space-y-1.5 text-xs text-slate-700">
+                <li><strong>Shelf Life:</strong> 24 Months | Zero Trans-Fat &amp; Cholesterol Free</li>
+                <li><strong>Packaging:</strong> 200g, 400g, 500g Pillow Packs &amp; 5kg Institutional Bulk</li>
+              </ul>
+            </div>
+          </div>
+          <div class="px-8 pb-8 flex flex-wrap gap-3">
+            <button onclick="openQuoteModal('Spaghetti & Pasta')" class="flex-1 py-3 px-5 rounded-xl bg-primo-navy hover:bg-primo-navy-light text-white font-bold text-xs uppercase tracking-wider transition-all">
+              Request Export Quote
+            </button>
+            <a href="https://wa.me/919829012345?text=Hello%20PRIMO%20Global,%20please%20share%20details%20for%20Spaghetti%20and%20Pasta." target="_blank" rel="noopener" class="py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs uppercase tracking-wider inline-flex items-center gap-2">
+              <i class="fa-brands fa-whatsapp"></i> WhatsApp
+            </a>
+          </div>
+        </article>
+
+        <!-- Food Card 3: Authentic Indian Spices -->
+        <article class="bg-white rounded-3xl overflow-hidden shadow-luxury border border-slate-200/90 flex flex-col justify-between">
+          <div>
+            <div class="relative h-64 img-fallback-bg overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1532336414038-cf19250c5757?auto=format&fit=crop&w=900&q=85"
+                alt="Authentic Whole & Ground Indian Spices"
+                class="w-full h-full object-cover"
+              />
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-primo-navy/90 text-primo-gold text-xs font-bold uppercase tracking-wider">
+                Whole &amp; Cryo-Ground
+              </span>
+            </div>
+            <div class="p-8">
+              <h3 class="font-serif text-2xl font-bold text-primo-navy">AUTHENTIC INDIAN SPICES</h3>
+              <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+                High-curcumin Turmeric fingers/powder, Guntur &amp; Kashmiri Red Chilli, Cumin seeds, Coriander, Black Pepper, Green Cardamom, and blended Masalas.
+              </p>
+              <ul class="mt-4 space-y-1.5 text-xs text-slate-700">
+                <li><strong>Quality Assurance:</strong> ETO / Steam Sterilized options, Pesticide &amp; Aflatoxin tested</li>
+                <li><strong>Packaging:</strong> 100g–1kg Retail Boxes/Pouches &amp; 25kg Craft Paper/PP Bags</li>
+              </ul>
+            </div>
+          </div>
+          <div class="px-8 pb-8 flex flex-wrap gap-3">
+            <button onclick="openQuoteModal('Authentic Indian Spices')" class="flex-1 py-3 px-5 rounded-xl bg-primo-navy hover:bg-primo-navy-light text-white font-bold text-xs uppercase tracking-wider transition-all">
+              Request Export Quote
+            </button>
+            <a href="https://wa.me/919829012345?text=Hello%20PRIMO%20Global,%20please%20share%20catalog%20for%20Indian%20Spices." target="_blank" rel="noopener" class="py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs uppercase tracking-wider inline-flex items-center gap-2">
+              <i class="fa-brands fa-whatsapp"></i> WhatsApp
+            </a>
+          </div>
+        </article>
+
+        <!-- Food Card 4: Confectionery, Candies & Tomato Puree -->
+        <article class="bg-white rounded-3xl overflow-hidden shadow-luxury border border-slate-200/90 flex flex-col justify-between">
+          <div>
+            <div class="relative h-64 img-fallback-bg overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1582058091505-f87a2e55a40f?auto=format&fit=crop&w=900&q=85"
+                alt="Confectionery, Fruit Candies & Concentrated Tomato Puree"
+                class="w-full h-full object-cover"
+              />
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-primo-navy/90 text-primo-gold text-xs font-bold uppercase tracking-wider">
+                FMCG &amp; Culinary
+              </span>
+            </div>
+            <div class="p-8">
+              <h3 class="font-serif text-2xl font-bold text-primo-navy">CONFECTIONERY &amp; TOMATO PURÉE</h3>
+              <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+                Fruit-filled hard boiled candies, eclairs, lollipops, and rich 28–30° Brix double-concentrated Tomato Purée &amp; Paste for retail and HoReCa distributors.
+              </p>
+              <ul class="mt-4 space-y-1.5 text-xs text-slate-700">
+                <li><strong>Certifications:</strong> FSSAI, ISO 22000, HACCP &amp; Halal Certified</li>
+                <li><strong>Packaging:</strong> Retail Jars, Pouches, 850g/4.5kg Tin Cans &amp; 220kg Aseptic Drums</li>
+              </ul>
+            </div>
+          </div>
+          <div class="px-8 pb-8 flex flex-wrap gap-3">
+            <button onclick="openQuoteModal('Confectionery & Tomato Puree')" class="flex-1 py-3 px-5 rounded-xl bg-primo-navy hover:bg-primo-navy-light text-white font-bold text-xs uppercase tracking-wider transition-all">
+              Request Export Quote
+            </button>
+            <a href="https://wa.me/919829012345?text=Hello%20PRIMO%20Global,%20please%20share%20details%20for%20Confectionery%20and%20Tomato%20Puree." target="_blank" rel="noopener" class="py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs uppercase tracking-wider inline-flex items-center gap-2">
+              <i class="fa-brands fa-whatsapp"></i> WhatsApp
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <!-- The PRIMO Global Advantage Banner -->
+      <div class="mt-14 bg-primo-navy text-white rounded-3xl p-8 sm:p-10 border border-primo-gold/30 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+        <div>
+          <span class="text-primo-gold text-xs font-bold uppercase tracking-widest">Why Importers Choose Us</span>
+          <h3 class="font-serif text-2xl sm:text-3xl font-bold mt-1">The PRIMO Global Advantage</h3>
+          <p class="text-slate-300 text-sm mt-2 max-w-2xl">
+            Multi-SKU container consolidation, multilingual private-label artwork support, and guaranteed on-schedule vessel dispatch across Middle East, African, European, and North American ports.
+          </p>
+        </div>
+        <button onclick="openQuoteModal('Food Products Consolidated Order')" class="px-7 py-4 rounded-2xl bg-primo-gold hover:bg-primo-gold-light text-primo-navy font-bold text-xs uppercase tracking-wider whitespace-nowrap shadow-lg transition-all">
+          Download Food Spec Sheet
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- PAGE 3: ELECTRICALS (FANS, GEYSERS, LED LIGHTING & SPECS)             -->
+  <!-- ===================================================================== -->
+  <section id="page-electricals" class="page-view hidden">
+    <div class="bg-primo-navy text-white py-16 sm:py-20 border-b border-primo-gold/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-wrap items-center gap-2 text-xs text-primo-gold font-bold uppercase tracking-widest mb-4">
+          <button onclick="switchPage('home')" class="hover:underline">Home</button>
+          <span>/</span>
+          <span>Electricals Division</span>
+        </div>
+        <h1 class="font-serif text-4xl sm:text-5xl font-bold text-white">ELECTRICALS</h1>
+        <p class="mt-4 text-lg text-slate-300 max-w-3xl leading-relaxed">
+          Precision-engineered residential, commercial, and industrial electrical appliances built with 100% electrolytic copper windings, high-efficiency thermal insulation, and international safety compliance.
+        </p>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <!-- Card 1: INDUSTRIAL FANS (Ceiling Fan Photo) -->
+        <article class="bg-white rounded-3xl overflow-hidden shadow-luxury border border-slate-200/90 flex flex-col justify-between group hover:border-primo-gold transition-all">
+          <div>
+            <div class="relative h-64 img-fallback-bg overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?auto=format&fit=crop&w=900&q=85"
+                alt="INDUSTRIAL FANS — Modern White Ceiling Fan"
+                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+              />
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-primo-navy/90 text-primo-gold text-xs font-bold uppercase tracking-wider border border-primo-gold/35">
+                100% Copper Motor
+              </span>
+            </div>
+            <div class="p-8">
+              <h2 class="font-serif text-2xl font-bold text-primo-navy">INDUSTRIAL FANS</h2>
+              <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+                Aerodynamic high-air-delivery Ceiling Fans (1200mm / 1400mm), Heavy-Duty Pedestal Fans, Wall-Mounted Air Circulators, and Industrial Exhaust Fans engineered for tropical climates.
+              </p>
+              <ul class="mt-4 space-y-1.5 text-xs text-slate-700">
+                <li><strong>Motor Spec:</strong> 100% Copper Winding, Double Ball Bearing, Low Wattage</li>
+                <li><strong>Finish:</strong> Powder-coated anti-corrosive aluminum &amp; ABS blades</li>
+              </ul>
+            </div>
+          </div>
+          <div class="px-8 pb-8 flex gap-3">
+            <button onclick="openQuoteModal('Industrial & Ceiling Fans')" class="flex-1 py-3 px-4 rounded-xl bg-primo-navy hover:bg-primo-navy-light text-white font-bold text-xs uppercase tracking-wider transition-all">
+              Request Quote
+            </button>
+            <a href="https://wa.me/919829012345?text=Hello%20PRIMO%20Global,%20I%20want%20export%20pricing%20for%20Ceiling%20and%20Industrial%20Fans." target="_blank" rel="noopener" class="py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs uppercase tracking-wider inline-flex items-center gap-1.5">
+              <i class="fa-brands fa-whatsapp"></i> Chat
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 2: GEYSERS (Wall-Mounted Water Heater Photo) -->
+        <article class="bg-white rounded-3xl overflow-hidden shadow-luxury border border-slate-200/90 flex flex-col justify-between group hover:border-primo-gold transition-all">
+          <div>
+            <div class="relative h-64 img-fallback-bg overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1585314062340-f1a5a7c9328d?auto=format&fit=crop&w=900&q=85"
+                alt="GEYSERS — Wall-Mounted Electric Storage Water Heater Geyser"
+                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+              />
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-primo-navy/90 text-primo-gold text-xs font-bold uppercase tracking-wider border border-primo-gold/35">
+                10L – 50L Capacity
+              </span>
+            </div>
+            <div class="p-8">
+              <h2 class="font-serif text-2xl font-bold text-primo-navy">GEYSERS</h2>
+              <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+                Vertical &amp; horizontal wall-mounted electric storage water heaters (10L, 15L, 25L, 35L, 50L) featuring titanium glass-lined inner tanks, high-density PUF insulation, and multi-function safety valves.
+              </p>
+              <ul class="mt-4 space-y-1.5 text-xs text-slate-700">
+                <li><strong>Heating Element:</strong> Incoloy 800 / Copper-sheathed rapid-heat coil</li>
+                <li><strong>Pressure Rating:</strong> 8 Bar high-rise building compatibility</li>
+              </ul>
+            </div>
+          </div>
+          <div class="px-8 pb-8 flex gap-3">
+            <button onclick="openQuoteModal('Electric Storage Geysers (10L-50L)')" class="flex-1 py-3 px-4 rounded-xl bg-primo-navy hover:bg-primo-navy-light text-white font-bold text-xs uppercase tracking-wider transition-all">
+              Request Quote
+            </button>
+            <a href="https://wa.me/919829012345?text=Hello%20PRIMO%20Global,%20I%20want%20export%20pricing%20for%20Electric%20Geysers." target="_blank" rel="noopener" class="py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs uppercase tracking-wider inline-flex items-center gap-1.5">
+              <i class="fa-brands fa-whatsapp"></i> Chat
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 3: LED LIGHTING -->
+        <article class="bg-white rounded-3xl overflow-hidden shadow-luxury border border-slate-200/90 flex flex-col justify-between group hover:border-primo-gold transition-all">
+          <div>
+            <div class="relative h-64 img-fallback-bg overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=900&q=85"
+                alt="LED LIGHTING — Commercial LED Panels, Downlights & Industrial Fixtures"
+                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+              />
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-primo-navy/90 text-primo-gold text-xs font-bold uppercase tracking-wider border border-primo-gold/35">
+                Commercial &amp; Industrial
+              </span>
+            </div>
+            <div class="p-8">
+              <h2 class="font-serif text-2xl font-bold text-primo-navy">LED LIGHTING</h2>
+              <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+                Flicker-free slim LED ceiling panels, COB architectural downlights, IP65 waterproof street lights, and high-bay warehouse floodlights with 4kV surge protection.
+              </p>
+              <ul class="mt-4 space-y-1.5 text-xs text-slate-700">
+                <li><strong>Luminous Efficacy:</strong> 110–140 lm/W | Power Factor &gt; 0.95</li>
+                <li><strong>Color Temperatures:</strong> 3000K Warm White, 4000K Natural, 6500K Cool Daylight</li>
+              </ul>
+            </div>
+          </div>
+          <div class="px-8 pb-8 flex gap-3">
+            <button onclick="openQuoteModal('Commercial & Industrial LED Lighting')" class="flex-1 py-3 px-4 rounded-xl bg-primo-navy hover:bg-primo-navy-light text-white font-bold text-xs uppercase tracking-wider transition-all">
+              Request Quote
+            </button>
+            <a href="https://wa.me/919829012345?text=Hello%20PRIMO%20Global,%20I%20want%20export%20pricing%20for%20LED%20Lighting." target="_blank" rel="noopener" class="py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs uppercase tracking-wider inline-flex items-center gap-1.5">
+              <i class="fa-brands fa-whatsapp"></i> Chat
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Technical Specifications & Compliance Block -->
+      <div class="mt-14 bg-primo-navy text-white rounded-3xl p-8 sm:p-10 border border-primo-gold/35">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-white/10">
+          <div>
+            <span class="text-primo-gold text-xs font-bold uppercase tracking-widest">Engineering Standards</span>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold mt-1">TECHNICAL SPECIFICATIONS &amp; COMPLIANCE</h3>
+          </div>
+          <button onclick="openQuoteModal('Electricals OEM / Private Label')" class="px-6 py-3 rounded-xl bg-primo-gold hover:bg-primo-gold-light text-primo-navy font-bold text-xs uppercase tracking-wider transition-all self-start md:self-auto">
+            Request OEM Catalog
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
+          <div class="p-6 rounded-2xl bg-white/5 border border-white/10">
+            <div class="text-primo-gold text-xs font-bold uppercase tracking-wider">Rated Voltage &amp; Frequency</div>
+            <div class="text-xl font-bold text-white mt-2">220V - 240V / 50Hz</div>
+            <p class="text-xs text-slate-300 mt-2">Custom 110V / 60Hz configurations available for Americas &amp; select GCC grids.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-white/5 border border-white/10">
+            <div class="text-primo-gold text-xs font-bold uppercase tracking-wider">Quality Certifications</div>
+            <div class="text-xl font-bold text-white mt-2">IEC / CE / ISI Standard</div>
+            <p class="text-xs text-slate-300 mt-2">Full CB test reports, RoHS compliance, and SASO/SONCAP pre-shipment certification support.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-white/5 border border-white/10">
+            <div class="text-primo-gold text-xs font-bold uppercase tracking-wider">Export Logistics</div>
+            <div class="text-xl font-bold text-white mt-2">Strategic Trade Hubs</div>
+            <p class="text-xs text-slate-300 mt-2">Drop-test certified export master cartons palletized for damage-free FCL &amp; LCL transit.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- PAGE 4: WIRES & CABLES                                                -->
+  <!-- ===================================================================== -->
+  <section id="page-wires" class="page-view hidden">
+    <div class="bg-primo-navy text-white py-16 sm:py-20 border-b border-primo-gold/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-wrap items-center gap-2 text-xs text-primo-gold font-bold uppercase tracking-widest mb-4">
+          <button onclick="switchPage('home')" class="hover:underline">Home</button>
+          <span>/</span>
+          <span>Wires &amp; Cables Division</span>
+        </div>
+        <h1 class="font-serif text-4xl sm:text-5xl font-bold text-white">WIRES &amp; CABLES</h1>
+        <p class="mt-4 text-lg text-slate-300 max-w-3xl leading-relaxed">
+          High-conductivity 99.97% pure Electrolytic Tough Pitch (ETP) copper conductors engineered for residential infrastructure, commercial complexes, industrial plants, and utility power distribution.
+        </p>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center bg-white rounded-3xl p-8 sm:p-10 shadow-luxury border border-slate-200">
+        <div class="lg:col-span-5">
+          <div class="relative h-80 rounded-2xl overflow-hidden img-fallback-bg shadow-md">
+            <img
+              src="https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?auto=format&fit=crop&w=900&q=85"
+              alt="Multi-core copper electrical wires and armored power cables"
+              class="w-full h-full object-cover"
+            />
+            <span class="absolute bottom-4 left-4 px-3.5 py-1.5 rounded-xl bg-primo-navy/90 text-primo-gold text-xs font-bold uppercase tracking-wider">
+              99.97% Pure ETP Copper
+            </span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <span class="text-primo-gold text-xs font-bold uppercase tracking-widest">Conductor &amp; Insulation Matrix</span>
+          <h2 class="font-serif text-3xl font-bold text-primo-navy mt-1">INDUSTRIAL &amp; DOMESTIC CABLE PORTFOLIO</h2>
+          <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+            Manufactured with high-precision online laser diameter control and spark testing to guarantee zero insulation pinholes, low conductor resistance, and superior fire-retardant safety.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 mt-7">
+            <div class="p-5 rounded-2xl bg-primo-offwhite border border-slate-200">
+              <h3 class="font-bold text-primo-navy text-xs uppercase tracking-wider flex items-center gap-2">
+                <i class="fa-solid fa-bolt text-primo-gold"></i> Wire Types
+              </h3>
+              <p class="text-slate-600 text-xs mt-2 leading-relaxed">
+                Single-Core FR / FRLS / ZHFR House Wires (1.0 sq.mm to 16 sq.mm), Multi-Core Flexible Industrial Cables, Submersible Flat Cables, and LT XLPE Armored Power Cables.
+              </p>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-primo-offwhite border border-slate-200">
+              <h3 class="font-bold text-primo-navy text-xs uppercase tracking-wider flex items-center gap-2">
+                <i class="fa-solid fa-gauge-high text-primo-gold"></i> Voltage Range
+              </h3>
+              <p class="text-slate-600 text-xs mt-2 leading-relaxed">
+                Up to 1100V (1.1 kV) grade for domestic &amp; industrial wiring, and 3.3 kV to 33 kV Medium Voltage XLPE power transmission cables.
+              </p>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-primo-offwhite border border-slate-200">
+              <h3 class="font-bold text-primo-navy text-xs uppercase tracking-wider flex items-center gap-2">
+                <i class="fa-solid fa-shield-halved text-primo-gold"></i> Insulation
+              </h3>
+              <p class="text-slate-600 text-xs mt-2 leading-relaxed">
+                High-oxygen-index Flame Retardant (FR) PVC, Flame Retardant Low Smoke (FRLS), Zero Halogen Flame Retardant (HFFR/ZHFR), and Cross-Linked Polyethylene (XLPE).
+              </p>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-primo-offwhite border border-slate-200">
+              <h3 class="font-bold text-primo-navy text-xs uppercase tracking-wider flex items-center gap-2">
+                <i class="fa-solid fa-boxes-packing text-primo-gold"></i> Export Packing
+              </h3>
+              <p class="text-slate-600 text-xs mt-2 leading-relaxed">
+                90m / 100m / 180m shrink-wrapped coils in branded corrugated boxes, and 500m / 1000m fumigated wooden &amp; steel cable drums.
+              </p>
+            </div>
+          </div>
+
+          <div class="mt-8 flex flex-wrap gap-4">
+            <button onclick="openQuoteModal('Wires & Cables Bulk Quote')" class="px-7 py-3.5 rounded-xl bg-primo-gold hover:bg-primo-gold-light text-primo-navy font-bold text-xs uppercase tracking-wider shadow-md transition-all">
+              Get Quote
+            </button>
+            <a href="https://wa.me/919829012345?text=Hello%20PRIMO%20Global,%20please%20share%20copper%20wire%20and%20cable%20price%20list." target="_blank" rel="noopener" class="px-6 py-3.5 rounded-xl bg-primo-navy hover:bg-primo-navy-light text-white font-bold text-xs uppercase tracking-wider inline-flex items-center gap-2 transition-all">
+              <i class="fa-brands fa-whatsapp text-emerald-400 text-base"></i> Share BOQ on WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- PAGE 5: BUILDING & SANITARY (TILES, SANITARYWARE & INDUSTRIAL PIPES)  -->
+  <!-- ===================================================================== -->
+  <section id="page-sanitary" class="page-view hidden">
+    <div class="bg-primo-navy text-white py-16 sm:py-20 border-b border-primo-gold/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-wrap items-center gap-2 text-xs text-primo-gold font-bold uppercase tracking-widest mb-4">
+          <button onclick="switchPage('home')" class="hover:underline">Home</button>
+          <span>/</span>
+          <span>Building &amp; Sanitary Division</span>
+        </div>
+        <h1 class="font-serif text-4xl sm:text-5xl font-bold text-white">BUILDING &amp; SANITARY</h1>
+        <p class="mt-4 text-lg text-slate-300 max-w-3xl leading-relaxed">
+          Architectural surface finishes, precision-glazed ceramic sanitaryware, and high-pressure polymer piping systems sourced directly from India’s leading Morbi and industrial manufacturing clusters.
+        </p>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <!-- Card 1: PREMIUM TILES (Tiles & Design Pattern Close-up Photo) -->
+        <article class="bg-white rounded-3xl overflow-hidden shadow-luxury border border-slate-200/90 flex flex-col justify-between group hover:border-primo-gold transition-all">
+          <div>
+            <div class="relative h-64 img-fallback-bg overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1615971677499-5467cbab01c0?auto=format&fit=crop&w=900&q=85"
+                alt="PREMIUM TILES — Porcelain & Vitrified Tile Design Patterns"
+                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+              />
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-primo-navy/90 text-primo-gold text-xs font-bold uppercase tracking-wider border border-primo-gold/35">
+                GVT / PGVT / Porcelain
+              </span>
+            </div>
+            <div class="p-8">
+              <h2 class="font-serif text-2xl font-bold text-primo-navy">PREMIUM TILES</h2>
+              <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+                High-definition digital Glazed Vitrified Tiles (GVT), Polished GVT (PGVT), Full-Body Porcelain slabs, Ceramic Wall Tiles, and heavy-duty Outdoor Parking Pavers.
+              </p>
+              <ul class="mt-4 space-y-1.5 text-xs text-slate-700">
+                <li><strong>Sizes:</strong> 600x600mm, 600x1200mm, 800x1600mm &amp; 1200x2400mm Slabs</li>
+                <li><strong>Finishes:</strong> High Gloss, Satin Matte, Carving, Sugar &amp; Rustic Wood/Marble</li>
+              </ul>
+            </div>
+          </div>
+          <div class="px-8 pb-8 flex gap-3">
+            <button onclick="openQuoteModal('Premium Porcelain & Vitrified Tiles')" class="flex-1 py-3 px-4 rounded-xl bg-primo-navy hover:bg-primo-navy-light text-white font-bold text-xs uppercase tracking-wider transition-all">
+              Request Quote
+            </button>
+            <a href="https://wa.me/919829012345?text=Hello%20PRIMO%20Global,%20please%20share%20tile%20designs%20and%20FOB%20Mundra%20rates." target="_blank" rel="noopener" class="py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs uppercase tracking-wider inline-flex items-center gap-1.5">
+              <i class="fa-brands fa-whatsapp"></i> Chat
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 2: SANITARYWARE (Wash Basins & Commodes) -->
+        <article class="bg-white rounded-3xl overflow-hidden shadow-luxury border border-slate-200/90 flex flex-col justify-between group hover:border-primo-gold transition-all">
+          <div>
+            <div class="relative h-64 img-fallback-bg overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=900&q=85"
+                alt="SANITARYWARE — Ceramic Wash Basins, One-Piece Commodes & Wall-Hung Closets"
+                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+              />
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-primo-navy/90 text-primo-gold text-xs font-bold uppercase tracking-wider border border-primo-gold/35">
+                Basins &amp; Commodes
+              </span>
+            </div>
+            <div class="p-8">
+              <h2 class="font-serif text-2xl font-bold text-primo-navy">SANITARYWARE</h2>
+              <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+                Rimless One-Piece &amp; Wall-Hung Water Closets (Commodes), Table-Top Designer Wash Basins, Pedestal Basins, Urinals, and Soft-Close UF Seat Covers.
+              </p>
+              <ul class="mt-4 space-y-1.5 text-xs text-slate-700">
+                <li><strong>Glaze Quality:</strong> Nano-antibacterial stain-resistant vitreous china</li>
+                <li><strong>Flushing:</strong> Dual-flush 3/6L water-saving siphonic &amp; washdown mechanisms</li>
+              </ul>
+            </div>
+          </div>
+          <div class="px-8 pb-8 flex gap-3">
+            <button onclick="openQuoteModal('Sanitaryware (Wash Basins & Commodes)')" class="flex-1 py-3 px-4 rounded-xl bg-primo-navy hover:bg-primo-navy-light text-white font-bold text-xs uppercase tracking-wider transition-all">
+              Request Quote
+            </button>
+            <a href="https://wa.me/919829012345?text=Hello%20PRIMO%20Global,%20please%20share%20Sanitaryware%20basin%20and%20commode%20catalog." target="_blank" rel="noopener" class="py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs uppercase tracking-wider inline-flex items-center gap-1.5">
+              <i class="fa-brands fa-whatsapp"></i> Chat
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 3: INDUSTRIAL PIPES -->
+        <article class="bg-white rounded-3xl overflow-hidden shadow-luxury border border-slate-200/90 flex flex-col justify-between group hover:border-primo-gold transition-all">
+          <div>
+            <div class="relative h-64 img-fallback-bg overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=900&q=85"
+                alt="INDUSTRIAL PIPES — UPVC, CPVC & HDPE Piping Systems"
+                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+              />
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-primo-navy/90 text-primo-gold text-xs font-bold uppercase tracking-wider border border-primo-gold/35">
+                UPVC / CPVC / HDPE
+              </span>
+            </div>
+            <div class="p-8">
+              <h2 class="font-serif text-2xl font-bold text-primo-navy">INDUSTRIAL PIPES</h2>
+              <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+                Corrosion-free UPVC plumbing &amp; SWR drainage pipes, high-temperature CPVC hot/cold water pipes, and heavy-duty HDPE agricultural &amp; municipal pressure pipelines with full fittings.
+              </p>
+              <ul class="mt-4 space-y-1.5 text-xs text-slate-700">
+                <li><strong>Standards:</strong> ASTM D1785, DIN 8062, ISO 4427 &amp; IS 4985 compliant</li>
+                <li><strong>Diameters:</strong> 20mm to 400mm (SDR 11 / SDR 13.5 / Schedule 40 &amp; 80)</li>
+              </ul>
+            </div>
+          </div>
+          <div class="px-8 pb-8 flex gap-3">
+            <button onclick="openQuoteModal('Industrial UPVC/CPVC/HDPE Pipes')" class="flex-1 py-3 px-4 rounded-xl bg-primo-navy hover:bg-primo-navy-light text-white font-bold text-xs uppercase tracking-wider transition-all">
+              Request Quote
+            </button>
+            <a href="https://wa.me/919829012345?text=Hello%20PRIMO%20Global,%20please%20share%20UPVC/CPVC/HDPE%20pipes%20export%20rates." target="_blank" rel="noopener" class="py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs uppercase tracking-wider inline-flex items-center gap-1.5">
+              <i class="fa-brands fa-whatsapp"></i> Chat
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Logistics & Standards Footer Card -->
+      <div class="mt-14 bg-primo-navy text-white rounded-3xl p-8 sm:p-10 border border-primo-gold/30 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+        <div>
+          <span class="text-primo-gold text-xs font-bold uppercase tracking-widest">Containerized Tile &amp; Sanitary Dispatch</span>
+          <h3 class="font-serif text-2xl sm:text-3xl font-bold mt-1">LOGISTICS &amp; STANDARDS</h3>
+          <p class="text-slate-300 text-sm mt-2 max-w-2xl">
+            Fumigated Euro-standard wooden pallets, edge-protected corrugated cartons, and lashing-secured 20ft heavy-duty containers dispatched directly from Mundra Port (30 mins from Morbi ceramic hub).
+          </p>
+        </div>
+        <button onclick="openQuoteModal('Building & Sanitary Mixed Container')" class="px-7 py-4 rounded-2xl bg-primo-gold hover:bg-primo-gold-light text-primo-navy font-bold text-xs uppercase tracking-wider whitespace-nowrap shadow-lg transition-all">
+          Request Container Loading Plan
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- PAGE 6: FRESH PRODUCE (ONIONS, POTATO, POMEGRANATES, BANANA)          -->
+  <!-- ===================================================================== -->
+  <section id="page-produce" class="page-view hidden">
+    <div class="bg-primo-navy text-white py-16 sm:py-20 border-b border-primo-gold/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-wrap items-center gap-2 text-xs text-primo-gold font-bold uppercase tracking-widest mb-4">
+          <button onclick="switchPage('home')" class="hover:underline">Home</button>
+          <span>/</span>
+          <span>Fresh Produce Division</span>
+        </div>
+        <h1 class="font-serif text-4xl sm:text-5xl font-bold text-white">FRESH PRODUCE</h1>
+        <p class="mt-4 text-lg text-slate-300 max-w-3xl leading-relaxed">
+          Hand-graded, farm-fresh Indian fruits and vegetables pre-cooled in modern packhouses and shipped worldwide in ventilated and temperature-controlled reefer containers.
+        </p>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-7">
+        <!-- Produce 1: ONIONS -->
+        <article class="bg-white rounded-3xl overflow-hidden shadow-luxury border border-slate-200/90 flex flex-col justify-between">
+          <div>
+            <div class="relative h-56 img-fallback-bg overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1618512496248-a07fe83aa8cb?auto=format&fit=crop&w=800&q=85"
+                alt="Fresh Indian Red Onions"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="p-6">
+              <h2 class="font-serif text-xl font-bold text-primo-navy">ONIONS</h2>
+              <p class="text-slate-600 text-xs mt-2 leading-relaxed">
+                Nashik Red &amp; Pink Onions with strong pungency, dry outer skin, and extended transit shelf-life. Sizes: 45mm+, 55mm+, 60mm+ in 5kg–25kg mesh bags.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button onclick="openQuoteModal('Fresh Red Onions')" class="w-full py-3 rounded-xl bg-primo-navy hover:bg-primo-navy-light text-white font-bold text-xs uppercase tracking-wider transition-all">
+              Get Reefer Quote
+            </button>
+          </div>
+        </article>
+
+        <!-- Produce 2: POTATO -->
+        <article class="bg-white rounded-3xl overflow-hidden shadow-luxury border border-slate-200/90 flex flex-col justify-between">
+          <div>
+            <div class="relative h-56 img-fallback-bg overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=800&q=85"
+                alt="Fresh Export Grade Potatoes"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="p-6">
+              <h2 class="font-serif text-xl font-bold text-primo-navy">POTATO</h2>
+              <p class="text-slate-600 text-xs mt-2 leading-relaxed">
+                Soil-free, firm-flesh Jyoti &amp; Lady Rosetta table and chipping potatoes sorted to uniform 45mm–80mm diameters in ventilated leno mesh and jute sacks.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button onclick="openQuoteModal('Fresh Table & Processing Potatoes')" class="w-full py-3 rounded-xl bg-primo-navy hover:bg-primo-navy-light text-white font-bold text-xs uppercase tracking-wider transition-all">
+              Get Reefer Quote
+            </button>
+          </div>
+        </article>
+
+        <!-- Produce 3: POMEGRANATES -->
+        <article class="bg-white rounded-3xl overflow-hidden shadow-luxury border border-slate-200/90 flex flex-col justify-between">
+          <div>
+            <div class="relative h-56 img-fallback-bg overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1541344999736-83eca272f6fc?auto=format&fit=crop&w=800&q=85"
+                alt="Fresh Bhagwa Pomegranates"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="p-6">
+              <h2 class="font-serif text-xl font-bold text-primo-navy">POMEGRANATES</h2>
+              <p class="text-slate-600 text-xs mt-2 leading-relaxed">
+                Deep-crimson Bhagwa variety with soft seeds, high Brix sweetness, and blemish-free skin packed in 3.5kg &amp; 5kg ventilated corrugated punnet cartons.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button onclick="openQuoteModal('Fresh Bhagwa Pomegranates')" class="w-full py-3 rounded-xl bg-primo-navy hover:bg-primo-navy-light text-white font-bold text-xs uppercase tracking-wider transition-all">
+              Get Reefer Quote
+            </button>
+          </div>
+        </article>
+
+        <!-- Produce 4: BANANA -->
+        <article class="bg-white rounded-3xl overflow-hidden shadow-luxury border border-slate-200/90 flex flex-col justify-between">
+          <div>
+            <div class="relative h-56 img-fallback-bg overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=800&q=85"
+                alt="Fresh Grand Naine Cavendish Bananas"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="p-6">
+              <h2 class="font-serif text-xl font-bold text-primo-navy">BANANA</h2>
+              <p class="text-slate-600 text-xs mt-2 leading-relaxed">
+                Green Cavendish G9 export bananas harvested at 38–46mm calibration, fungicide-treated, vacuum-packed in 13kg &amp; 13.5kg telescopic cartons at 13.5°C.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button onclick="openQuoteModal('Fresh Cavendish Bananas')" class="w-full py-3 rounded-xl bg-primo-navy hover:bg-primo-navy-light text-white font-bold text-xs uppercase tracking-wider transition-all">
+              Get Reefer Quote
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- CORPORATE FOOTER                                                      -->
+  <!-- ===================================================================== -->
+  <footer class="bg-primo-navy text-slate-300 border-t border-primo-gold/25 mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+        <div>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-primo-gold flex items-center justify-center text-primo-navy font-serif font-bold text-xl">
+              P
+            </div>
+            <span class="text-white font-serif font-bold text-xl tracking-wide">
+              PRIMO <span class="text-primo-gold">GLOBAL</span>
+            </span>
+          </div>
+          <p class="text-xs text-slate-400 mt-4 leading-relaxed">
+            Premier multi-commodity Indian B2B export house delivering certified quality, custom private-label packaging, and reliable containerized global logistics.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-white font-bold text-xs uppercase tracking-widest mb-4">Export Divisions</h4>
+          <ul class="space-y-2.5 text-xs">
+            <li><button onclick="switchPage('food')" class="hover:text-primo-gold transition-colors">Food Products &amp; Spices</button></li>
+            <li><button onclick="switchPage('electricals')" class="hover:text-primo-gold transition-colors">Electricals (Fans, Geysers, LED)</button></li>
+            <li><button onclick="switchPage('wires')" class="hover:text-primo-gold transition-colors">Wires &amp; Industrial Cables</button></li>
+            <li><button onclick="switchPage('sanitary')" class="hover:text-primo-gold transition-colors">Building Tiles &amp; Sanitaryware</button></li>
+            <li><button onclick="switchPage('produce')" class="hover:text-primo-gold transition-colors">Fresh Agricultural Produce</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-white font-bold text-xs uppercase tracking-widest mb-4">Trade &amp; Compliance</h4>
+          <ul class="space-y-2.5 text-xs text-slate-400">
+            <li>Incoterms: EXW, FOB, CFR, CIF</li>
+            <li>Ports: Mundra, Nhava Sheva, Kandla</li>
+            <li>Certifications: APEDA, FSSAI, IEC, ISO, CE</li>
+            <li>Inspection: SGS / Bureau Veritas / Intertek</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-white font-bold text-xs uppercase tracking-widest mb-4">Global Export Desk</h4>
+          <ul class="space-y-2.5 text-xs">
+            <li class="flex items-start gap-2.5">
+              <i class="fa-solid fa-location-dot text-primo-gold mt-0.5"></i>
+              <span>Corporate Trade Office, Jaipur, Rajasthan — 302001, India</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i class="fa-solid fa-envelope text-primo-gold"></i>
+              <a href="mailto:exports@primoglobal.co.in" class="hover:text-primo-gold">exports@primoglobal.co.in</a>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i class="fa-brands fa-whatsapp text-emerald-400 text-sm"></i>
+              <a href="https://wa.me/919829012345" target="_blank" rel="noopener" class="hover:text-emerald-400">+91 98290 12345 (24/7 Export Desk)</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p>&copy; 2026 PRIMO Global Exports. All Rights Reserved.</p>
+        <p>www.primoglobal.co.in — International B2B Trade Portal</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- INTERACTIVE B2B EXPORT QUOTE MODAL                                    -->
+  <!-- ===================================================================== -->
+  <div id="quoteModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-primo-navy/80 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full overflow-hidden shadow-2xl border border-primo-gold/40">
+      <div class="bg-primo-navy text-white px-7 py-5 flex items-center justify-between">
+        <div>
+          <span class="text-primo-gold text-[10px] font-bold uppercase tracking-widest">Direct Export Desk</span>
+          <h3 class="font-serif text-xl font-bold">Request B2B Export Quotation</h3>
+        </div>
+        <button onclick="closeQuoteModal()" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-colors">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <form id="quoteForm" onsubmit="submitQuoteForm(event)" class="p-7 space-y-4">
+        <div>
+          <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Selected Product / Division</label>
+          <input id="quoteProductInput" type="text" required class="w-full px-4 py-3 rounded-xl bg-primo-offwhite border border-slate-300 text-sm font-semibold text-primo-navy focus:outline-none focus:border-primo-gold" />
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Buyer / Company Name</label>
+            <input id="quoteNameInput" type="text" required placeholder="e.g., Al Noor Trading LLC" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-primo-gold" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Destination Port / Country</label>
+            <input id="quotePortInput" type="text" required placeholder="e.g., Jebel Ali, UAE" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-primo-gold" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Corporate Email / WhatsApp</label>
+            <input id="quoteContactInput" type="text" required placeholder="buyer@company.com" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-primo-gold" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Container Volume / Incoterm</label>
+            <select id="quoteVolumeInput" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:border-primo-gold">
+              <option>1 x 20ft FCL — FOB India</option>
+              <option>1 x 20ft FCL — CIF Destination</option>
+              <option>1 x 40ft HQ — FOB India</option>
+              <option>1 x 40ft HQ — CIF Destination</option>
+              <option>LCL Trial Consolidation</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Packaging &amp; Technical Notes</label>
+          <textarea id="quoteNotesInput" rows="2" placeholder="Specify private label requirements, certifications, or SKU breakdown..." class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-primo-gold"></textarea>
+        </div>
+
+        <div class="pt-2 flex flex-wrap items-center gap-3">
+          <button type="submit" class="flex-1 py-3.5 px-5 rounded-xl bg-primo-gold hover:bg-primo-gold-light text-primo-navy font-bold text-xs uppercase tracking-wider shadow-md transition-all">
+            Submit Official Inquiry
+          </button>
+          <button type="button" onclick="sendQuoteViaWhatsApp()" class="py-3.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs uppercase tracking-wider inline-flex items-center gap-2 transition-all">
+            <i class="fa-brands fa-whatsapp text-base"></i> Instant WhatsApp
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION BANNER -->
+  <div id="toastBanner" class="fixed bottom-6 right-6 z-50 hidden max-w-md bg-primo-navy text-white px-6 py-4 rounded-2xl shadow-2xl border border-primo-gold flex items-start gap-3.5">
+    <i class="fa-solid fa-circle-check text-primo-gold text-xl mt-0.5"></i>
+    <div>
+      <div class="font-bold text-sm text-white">Export Quotation Request Logged</div>
+      <p id="toastMessage" class="text-xs text-slate-300 mt-1"></p>
+    </div>
+  </div>
+
+  <script>
+    // 1. Multi-Page Division Switcher
+    function switchPage(pageId) {
+      document.querySelectorAll('.page-view').forEach((section) => {
+        section.classList.add('hidden');
+      });
+      const target = document.getElementById('page-' + pageId);
+      if (target) {
+        target.classList.remove('hidden');
+      }
+
+      document.querySelectorAll('.nav-pill').forEach((btn) => {
+        if (btn.getAttribute('data-nav') === pageId) {
+          btn.classList.add('active');
+        } else {
+          btn.classList.remove('active');
+        }
+      });
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // 2. Mobile Navigation Drawer Toggle
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobileMenu');
+      if (menu) {
+        menu.classList.toggle('hidden');
+      }
+    }
+
+    // 3. B2B Export Quote Modal Controls
+    function openQuoteModal(productName) {
+      const modal = document.getElementById('quoteModal');
+      const input = document.getElementById('quoteProductInput');
+      if (input) {
+        input.value = productName || 'General B2B Export Inquiry';
+      }
+      if (modal) {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      }
+    }
+
+    function closeQuoteModal() {
+      const modal = document.getElementById('quoteModal');
+      if (modal) {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toastBanner');
+      const text = document.getElementById('toastMessage');
+      if (text) text.textContent = msg;
+      if (toast) {
+        toast.classList.remove('hidden');
+        setTimeout(() => {
+          toast.classList.add('hidden');
+        }, 5000);
+      }
+    }
+
+    function submitQuoteForm(event) {
+      event.preventDefault();
+      const product = document.getElementById('quoteProductInput').value;
+      const company = document.getElementById('quoteNameInput').value;
+      const port = document.getElementById('quotePortInput').value;
+      closeQuoteModal();
+      showToast(`Thank you, ${company}. Our export desk has queued your Proforma Invoice & FOB/CIF quote for ${product} (${port}).`);
+      document.getElementById('quoteForm').reset();
+    }
+
+    function sendQuoteViaWhatsApp() {
+      const product = document.getElementById('quoteProductInput').value || 'Export Inquiry';
+      const company = document.getElementById('quoteNameInput').value || 'Prospective Buyer';
+      const port = document.getElementById('quotePortInput').value || 'Destination Port';
+      const volume = document.getElementById('quoteVolumeInput').value;
+      const msg = encodeURIComponent(
+        `Hello PRIMO Global Export Desk,\nCompany: ${company}\nProduct: ${product}\nDestination: ${port}\nOrder Volume: ${volume}\nPlease share your export catalog and FOB/CIF quotation.`
+      );
+      window.open(`https://wa.me/919829012345?text=${msg}`, '_blank', 'noopener');
+    }
+
+    // 4. Clean Offline Photo Fallback Handler (No Canvas Scripts)
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('img').forEach((img) => {
+        img.addEventListener('error', function () {
+          if (!this.dataset.fallbackApplied) {
+            this.dataset.fallbackApplied = 'true';
+            this.style.opacity = '0';
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
